@@ -25,13 +25,13 @@ body { margin: 0; display: grid; place-items: center; min-height: 100dvh; }
 .feature-lead { margin: 0; max-width: 24rem; color: #737178; font-size: clamp(1.05rem, 1.6vw, 1.25rem); line-height: 1.55; text-wrap: pretty; }
 @media (prefers-reduced-motion: no-preference) {
   .feature-brand, .feature-intro h1, .feature-lead {
-    animation: showcase-enter .72s cubic-bezier(.22, 1, .36, 1) backwards;
+    animation: showcase-enter 1.2s cubic-bezier(.25, .55, .35, 1) backwards;
   }
   .feature-brand { --entrance-offset: 6px; }
-  .feature-intro h1 { --entrance-blur: 3px; --entrance-offset: 16px; animation-delay: .08s; }
-  .feature-lead { --entrance-offset: 9px; animation-delay: .29s; }
-  .feature-hat { animation: hat-settle .67s cubic-bezier(.22, 1, .36, 1) .27s backwards; }
-  .feature-visual { animation: phone-enter 1s cubic-bezier(.22, 1, .36, 1) .12s backwards; }
+  .feature-intro h1 { --entrance-blur: 2px; --entrance-offset: 16px; animation-delay: .18s; }
+  .feature-lead { --entrance-offset: 9px; animation-delay: .68s; }
+  .feature-hat { animation: hat-settle 1.1s cubic-bezier(.25, .55, .35, 1) .47s backwards; }
+  .feature-visual { animation: phone-enter 1.65s cubic-bezier(.25, .55, .35, 1) .24s backwards; }
 }
 @keyframes showcase-enter {
   from { opacity: 0; transform: translateY(var(--entrance-offset)); filter: blur(var(--entrance-blur, 0px)); }
