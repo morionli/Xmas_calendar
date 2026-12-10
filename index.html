@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Walmart · 24 Days of Joy</title>
+<meta name="description" content="Try Day 1 of Walmart’s interactive holiday countdown.">
+<link rel="stylesheet" href="style.css?v=showcase-entrance">
+<script defer src="app.js?v=phone-start"></script>
+</head>
+<body>
+<div class="holiday-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<aside class="feature-intro" aria-labelledby="feature-title">
+  <img class="feature-brand" src="assets/walmart-spark.svg" alt="Walmart">
+  <h1 id="feature-title">24 <span class="feature-days">Day<span class="hat-letter">s<img class="feature-hat" src="assets/title-santa-hat.svg" alt=""></span></span> <em>of Joy</em></h1>
+  <p class="feature-lead">A holiday countdown that turns each day into a small shopping surprise.</p>
+</aside>
+<div class="feature-visual">
+<div class="phone-preview" id="experience" tabindex="-1">
+<span class="phone-earpiece" aria-hidden="true"></span>
+<div class="phone-display">
+<main id="stage" data-scene="welcome" aria-label="24 Days of Joy">
+  <div id="media" aria-hidden="true"></div>
+  <img class="walmart-logo" src="assets/walmart-spark.svg" alt="Walmart" width="371" height="418">
+  <section id="welcome">
+    <div class="title">
+      <div id="wordmark"><small>Walmart ✳</small><h2>24 Days<br>of Joy</h2></div>
+      <img id="title-image" alt="Walmart · 24 Days of Joy" hidden>
+    </div>
+    <button id="start" class="action" type="button" hidden>Start</button>
+  </section>
+  <section id="calendar" aria-label="Advent calendar" hidden>
+    <h2 class="calendar-title">
+      <span id="calendar-title-text">Day 1</span>
+      <img id="calendar-title-image" alt="Day 1" hidden>
+    </h2>
+    <div id="doors"></div>
+  </section>
+  <section id="gift" role="dialog" aria-modal="true" aria-labelledby="gift-title" aria-describedby="gift-details" hidden>
+    <div class="gift-card">
+      <img class="gift-sprig" src="assets/gift-sprig.png" alt="">
+      <h2 id="gift-title">20% off</h2>
+      <p id="gift-details">On kids’ essentials</p>
+      <a id="shop" class="action" href="https://www.walmart.com/shop/deals/kids">Shop Now</a>
+    </div>
+  </section>
+  <button id="asset-toggle" type="button" aria-haspopup="dialog" hidden>Demo assets</button>
+  <dialog id="asset-dialog">
+    <form method="dialog">
+      <h2>Demo assets</h2>
+      <div id="inputs"></div>
+      <p>Selected files stay in this preview tab. Close to replay the opening.</p>
+      <button class="action">Close</button>
+    </form>
+  </dialog>
+</main>
+<section id="kids-shop" class="kids-store" aria-labelledby="kids-heading" hidden>
+  <div class="store-shell">
+    <div class="store-toolbar">
+      <a class="store-back" href="#">Back to Calendar</a>
+      <details class="store-bag">
+        <summary>Bag (<span id="bag-count">0</span>)</summary>
+        <div class="bag-panel">
+          <p id="bag-empty">Your demo bag is empty.</p>
+          <ul id="bag-items"></ul>
+        </div>
+      </details>
+    </div>
+    <div class="store-heading">
+      <img src="assets/walmart-spark.svg" alt="Walmart">
+      <h2 id="kids-heading" tabindex="-1">Kids’ essentials</h2>
+      <p>Day 1 shopping preview</p>
+    </div>
+    <div class="store-filters" role="group" aria-label="Product categories">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="clothing" aria-pressed="false">Clothing</button>
+      <button type="button" data-filter="toys" aria-pressed="false">Toys</button>
+      <button type="button" data-filter="accessories" aria-pressed="false">Accessories</button>
+    </div>
+    <ul class="store-products">
+      <li class="product-card" data-category="clothing" data-product="Winter mittens">
+        <div class="product-image mittens" aria-hidden="true"></div>
+        <div class="product-content"><h3>Winter mittens</h3><p>$8.00</p><button type="button" aria-label="Add winter mittens to bag">Add to bag</button></div>
+      </li>
+      <li class="product-card" data-category="toys" data-product="Wooden stacking toy">
+        <div class="product-image stacking-toy" aria-hidden="true"></div>
+        <div class="product-content"><h3>Wooden stacking toy</h3><p>$12.00</p><button type="button" aria-label="Add wooden stacking toy to bag">Add to bag</button></div>
+      </li>
+      <li class="product-card" data-category="accessories" data-product="Kids’ backpack">
+        <div class="product-image backpack" aria-hidden="true"></div>
+        <div class="product-content"><h3>Kids’ backpack</h3><p>$16.00</p><button type="button" aria-label="Add kids’ backpack to bag">Add to bag</button></div>
+      </li>
+    </ul>
+    <p id="bag-status" class="visually-hidden" role="status"></p>
+    <a class="store-external" href="https://www.walmart.com/cp/kids/6957270">Visit Walmart.com</a>
+  </div>
+</section>
+</div>
+</div>
+</div>
+</body>
+</html>
