@@ -30,7 +30,7 @@ body { margin: 0; display: grid; place-items: center; min-height: 100dvh; }
   .feature-brand { --entrance-offset: 6px; }
   .feature-intro h1 { --entrance-blur: 2px; --entrance-offset: 16px; animation-delay: .18s; }
   .feature-lead { --entrance-offset: 9px; animation-delay: .68s; }
-  .feature-hat { animation: hat-settle 1.1s cubic-bezier(.25, .55, .35, 1) .47s backwards; }
+  .feature-hat { animation: hat-settle 1.16s linear .46s backwards; }
   .feature-visual { animation: phone-enter 1.65s cubic-bezier(.25, .55, .35, 1) .24s backwards; }
 }
 @keyframes showcase-enter {
@@ -38,8 +38,11 @@ body { margin: 0; display: grid; place-items: center; min-height: 100dvh; }
   to { opacity: 1; transform: translateY(0); filter: blur(0); }
 }
 @keyframes hat-settle {
-  from { opacity: 0; transform: translateY(-7px) rotate(5deg); }
-  to { opacity: 1; transform: rotate(16deg); }
+  0% { opacity: 0; transform: translate(-.16em, -.92em) rotate(-12deg); animation-timing-function: ease-out; }
+  24% { opacity: 1; transform: translate(-.1em, -.76em) rotate(-8deg); animation-timing-function: cubic-bezier(.5, 0, .85, .55); }
+  70% { transform: translateY(.025em) rotate(25deg); animation-timing-function: ease-out; }
+  83% { transform: translateY(-.055em) rotate(12deg); animation-timing-function: ease-in-out; }
+  100% { transform: rotate(16deg); }
 }
 @keyframes phone-enter {
   from { opacity: 0; transform: translateY(20px) scale(.985); }
