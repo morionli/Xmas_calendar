@@ -38,8 +38,7 @@ body { margin: 0; display: grid; place-items: center; min-height: 100dvh; }
   to { opacity: 1; transform: translateY(0); filter: blur(0); }
 }
 @keyframes hat-settle {
-  0% { transform: translate(-.22em, -100dvh) rotate(-12deg); animation-timing-function: cubic-bezier(.6, 0, .4, 1); }
-  55% { transform: translate(-.1em, -.82em) rotate(-6deg); animation-timing-function: cubic-bezier(.38, .15, .72, .7); }
+  0% { transform: translate(-.22em, -100dvh) rotate(-12deg); animation-timing-function: cubic-bezier(.4, 0, .72, .55); }
   76% { transform: translateY(.025em) rotate(25deg); animation-timing-function: ease-out; }
   87% { transform: translateY(-.055em) rotate(12deg); animation-timing-function: ease-in-out; }
   100% { transform: rotate(16deg); }
